@@ -6,15 +6,7 @@ import numpy as np
 model = mujoco.MjModel.from_xml_path("kuka_iiwa_14/scene.xml")
 # loads the robot and scene model from the xml
 data = mujoco.MjData(model)
-# creates a variable that saves robot data
-
-theta1 = data.ctrl[0]
-theta2 = data.ctrl[1]
-theta3 = data.ctrl[2]
-theta4 = data.ctrl[3]
-theta5 = data.ctrl[4]
-theta6 = data.ctrl[5]
-theta7 = data.ctrl[6]
+# creates a variable that saves robot data 
 
 d1 = 0.1575
 d2 = 0.2025
