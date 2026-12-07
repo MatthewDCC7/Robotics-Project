@@ -216,6 +216,7 @@ def IK(q):
 # the difference between the end effector position to the goal position
 
      distance = np.linalg.norm(error)
+     # combines the XYZ components into one distance, that distance being how far the end effector is from target
      
      if distance > 0.02:
           error = error *(0.02/ distance)
@@ -230,7 +231,7 @@ def IK(q):
      return q + dq
 
 np.round(FK(start), 3)
-
+# rounds the decimals to 3 decimal spaces from the forward kinematics, this is for tidyness
 
 q = start.copy()
 # sets the initial position of the kuka
